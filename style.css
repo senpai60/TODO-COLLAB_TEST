@@ -1,0 +1,97 @@
+
+
+:root{
+    --bg-main:#241917;
+    --accent-color:#753F29;
+    --ht-color:#F04166;
+    --t-color:#D89350;
+    
+}
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    color: var(--t-color);
+    font-family: "Stack Sans Text", sans-serif;
+}
+
+html, body {
+    width: 100%;
+    height: 100%;
+    background-color: var(--bg-main);
+    color: rgb(251, 252, 215);
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 100vh;
+}
+
+section{
+    width: 70%;
+    height: 80%;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    /* background-color: rgb(21, 37, 37); */
+}
+.input-section{
+    width: 100%;
+    height: 10%;
+    /* background: #a15b5b; */
+    display: flex;
+    gap: 5px;
+}
+.text-input{
+    width: 80%;
+    background-color: transparent;
+    border:1px solid #484545;
+    border-radius: 12px;
+    outline:none;
+    padding: 4px 20px;
+    color: rgb(251, 252, 215);
+}
+.add-btn{
+    width: 20%;
+    background-color: var(--accent-color);
+    border: none;
+    border-radius: 12px;
+}
+.add-btn:active{
+    scale: .9;
+    box-shadow:2px  #D89350;
+}
+
+/* OUTPUT AREA */
+
+.output-section{
+    width: 100%;
+    flex: 1;
+    background-color: var(--accent-color);
+    border-radius: 12px;
+    padding: 20px;
+}
+
+.task{
+    margin-top: 50px;
+    padding-bottom: 5px;
+    border-bottom: 2px solid var(--bg-main);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    
+}
+.btns button{
+    background-color: transparent;
+    border: none;
+    font-size: 2vw;
+    cursor: pointer;
+    transition: all ease-in-out .3s;
+}
+.btns button i{transition: all ease-in-out .3s;}
+.btns button:hover i{
+    color: #241917;
+}
